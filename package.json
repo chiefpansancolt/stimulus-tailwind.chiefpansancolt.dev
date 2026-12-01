@@ -19,7 +19,7 @@
   },
   "browserslist": "defaults, not ie <= 11",
   "dependencies": {
-    "@algolia/autocomplete-core": "^1.19.12",
+    "@algolia/autocomplete-core": "^1.19.13",
     "@headlessui/react": "^2.2.10",
     "@markdoc/markdoc": "^0.5.11",
     "@markdoc/next.js": "^0.6.1",
